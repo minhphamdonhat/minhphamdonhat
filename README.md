@@ -1,5 +1,8 @@
 <p align="center">
-  <img src="assets/logo-nameplate.png" alt="The Eloquent — Minh Pham's Press & Paper" width="520">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/logo-the-eloquent-dark.png">
+  <img src="assets/logo-the-eloquent-transparent.png" width="480" alt="The Eloquent — Minh Pham's Press & Paper">
+</picture>
 </p>
 
 <div align="center">
